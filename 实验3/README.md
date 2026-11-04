@@ -1,6 +1,6 @@
 # 实验三：HBase + Hadoop MapReduce PageRank + Spark PageRank
 
-> 不包含 GitHub 上传或实验报告。代码面向 **Ubuntu 22.04、Hadoop 3.x 伪分布式**，HBase Java API 面向 **HBase 2.x**。
+> 代码面向 **Ubuntu 22.04、Hadoop 3.x 伪分布式**，HBase Java API 面向 **HBase 2.x**。
 
 ## 0. 请先确认服务与版本
 
