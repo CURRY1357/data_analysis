@@ -1,0 +1,20 @@
+# Run with: hbase shell hbase/commands.hbase (from the project directory)
+# All operations act on an isolated table named lab_ops_shell.
+create 'lab_ops_shell', 'info'
+put 'lab_ops_shell', 'row1', 'info:name', 'Alice'
+put 'lab_ops_shell', 'row1', 'info:age', '20'
+put 'lab_ops_shell', 'row2', 'info:name', 'Bob'
+list
+scan 'lab_ops_shell'
+get 'lab_ops_shell', 'row1'
+count 'lab_ops_shell'
+alter 'lab_ops_shell', NAME => 'extra'
+put 'lab_ops_shell', 'row1', 'extra:note', 'temporary'
+scan 'lab_ops_shell'
+delete 'lab_ops_shell', 'row1', 'extra:note'
+alter 'lab_ops_shell', 'delete' => 'extra'
+delete 'lab_ops_shell', 'row1', 'info:age'
+scan 'lab_ops_shell'
+count 'lab_ops_shell'
+truncate 'lab_ops_shell'
+count 'lab_ops_shell'

@@ -1,0 +1,8 @@
+A	1	B,C
+B	1	C,D
+C	1	A
+D	1	C,E
+E	1	B
+F	1	A,E
+G	1	C
+H	1	
