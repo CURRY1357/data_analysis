@@ -1,0 +1,48 @@
+{
+  "transaction_count": 4000,
+  "min_support": 0.08,
+  "workers": 4,
+  "spark_master": "local[4]",
+  "serial_time_seconds": 0.028117,
+  "parallel_time_seconds": 1.680233,
+  "speedup": 0.0167,
+  "serial_itemset_count": 31,
+  "parallel_itemset_count": 31,
+  "same_itemsets": true,
+  "same_level_summary": true,
+  "same_result": true,
+  "serial_levels": [
+    {
+      "itemset_size": 1,
+      "candidate_count": 19,
+      "frequent_count": 12
+    },
+    {
+      "itemset_size": 2,
+      "candidate_count": 66,
+      "frequent_count": 14
+    },
+    {
+      "itemset_size": 3,
+      "candidate_count": 5,
+      "frequent_count": 5
+    }
+  ],
+  "parallel_levels": [
+    {
+      "itemset_size": 1,
+      "candidate_count": 19,
+      "frequent_count": 12
+    },
+    {
+      "itemset_size": 2,
+      "candidate_count": 66,
+      "frequent_count": 14
+    },
+    {
+      "itemset_size": 3,
+      "candidate_count": 5,
+      "frequent_count": 5
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "transaction_count": 4000,
+  "random_seed": 202604,
+  "item_count": 19,
+  "source": "程序生成的模拟购物篮数据",
+  "format": "每行一条交易，items 列中的商品使用 | 分隔"
+}

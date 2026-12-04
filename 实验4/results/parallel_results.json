@@ -1,0 +1,270 @@
+{
+  "algorithm": "Apriori",
+  "mode": "spark_parallel",
+  "framework": "Apache Spark 3.5.9",
+  "master": "local[4]",
+  "workers": 4,
+  "transaction_count": 4000,
+  "min_support": 0.08,
+  "frequent_itemsets": [
+    {
+      "items": [
+        "可乐"
+      ],
+      "support_count": 626,
+      "support": 0.1565
+    },
+    {
+      "items": [
+        "咖啡"
+      ],
+      "support_count": 864,
+      "support": 0.216
+    },
+    {
+      "items": [
+        "奶酪"
+      ],
+      "support_count": 373,
+      "support": 0.09325
+    },
+    {
+      "items": [
+        "方便面"
+      ],
+      "support_count": 626,
+      "support": 0.1565
+    },
+    {
+      "items": [
+        "果汁"
+      ],
+      "support_count": 733,
+      "support": 0.18325
+    },
+    {
+      "items": [
+        "火腿"
+      ],
+      "support_count": 626,
+      "support": 0.1565
+    },
+    {
+      "items": [
+        "牛奶"
+      ],
+      "support_count": 1582,
+      "support": 0.3955
+    },
+    {
+      "items": [
+        "苹果"
+      ],
+      "support_count": 733,
+      "support": 0.18325
+    },
+    {
+      "items": [
+        "面包"
+      ],
+      "support_count": 2446,
+      "support": 0.6115
+    },
+    {
+      "items": [
+        "饼干"
+      ],
+      "support_count": 864,
+      "support": 0.216
+    },
+    {
+      "items": [
+        "香蕉"
+      ],
+      "support_count": 733,
+      "support": 0.18325
+    },
+    {
+      "items": [
+        "鸡蛋"
+      ],
+      "support_count": 1209,
+      "support": 0.30225
+    },
+    {
+      "items": [
+        "可乐",
+        "方便面"
+      ],
+      "support_count": 626,
+      "support": 0.1565
+    },
+    {
+      "items": [
+        "可乐",
+        "火腿"
+      ],
+      "support_count": 626,
+      "support": 0.1565
+    },
+    {
+      "items": [
+        "咖啡",
+        "面包"
+      ],
+      "support_count": 864,
+      "support": 0.216
+    },
+    {
+      "items": [
+        "咖啡",
+        "饼干"
+      ],
+      "support_count": 864,
+      "support": 0.216
+    },
+    {
+      "items": [
+        "奶酪",
+        "牛奶"
+      ],
+      "support_count": 373,
+      "support": 0.09325
+    },
+    {
+      "items": [
+        "奶酪",
+        "面包"
+      ],
+      "support_count": 373,
+      "support": 0.09325
+    },
+    {
+      "items": [
+        "方便面",
+        "火腿"
+      ],
+      "support_count": 626,
+      "support": 0.1565
+    },
+    {
+      "items": [
+        "果汁",
+        "苹果"
+      ],
+      "support_count": 733,
+      "support": 0.18325
+    },
+    {
+      "items": [
+        "果汁",
+        "香蕉"
+      ],
+      "support_count": 733,
+      "support": 0.18325
+    },
+    {
+      "items": [
+        "牛奶",
+        "面包"
+      ],
+      "support_count": 1582,
+      "support": 0.3955
+    },
+    {
+      "items": [
+        "牛奶",
+        "鸡蛋"
+      ],
+      "support_count": 1209,
+      "support": 0.30225
+    },
+    {
+      "items": [
+        "苹果",
+        "香蕉"
+      ],
+      "support_count": 733,
+      "support": 0.18325
+    },
+    {
+      "items": [
+        "面包",
+        "饼干"
+      ],
+      "support_count": 864,
+      "support": 0.216
+    },
+    {
+      "items": [
+        "面包",
+        "鸡蛋"
+      ],
+      "support_count": 1209,
+      "support": 0.30225
+    },
+    {
+      "items": [
+        "可乐",
+        "方便面",
+        "火腿"
+      ],
+      "support_count": 626,
+      "support": 0.1565
+    },
+    {
+      "items": [
+        "咖啡",
+        "面包",
+        "饼干"
+      ],
+      "support_count": 864,
+      "support": 0.216
+    },
+    {
+      "items": [
+        "奶酪",
+        "牛奶",
+        "面包"
+      ],
+      "support_count": 373,
+      "support": 0.09325
+    },
+    {
+      "items": [
+        "果汁",
+        "苹果",
+        "香蕉"
+      ],
+      "support_count": 733,
+      "support": 0.18325
+    },
+    {
+      "items": [
+        "牛奶",
+        "面包",
+        "鸡蛋"
+      ],
+      "support_count": 1209,
+      "support": 0.30225
+    }
+  ],
+  "levels": [
+    {
+      "itemset_size": 1,
+      "candidate_count": 19,
+      "frequent_count": 12
+    },
+    {
+      "itemset_size": 2,
+      "candidate_count": 66,
+      "frequent_count": 14
+    },
+    {
+      "itemset_size": 3,
+      "candidate_count": 5,
+      "frequent_count": 5
+    }
+  ],
+  "elapsed_seconds": 1.680233
+}
