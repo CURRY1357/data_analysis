@@ -93,8 +93,7 @@ node tests/test_ui_logic.js
 ├── data/                  模拟日志
 ├── web/                   可视化页面与演示摘要
 ├── tests/                 处理和交互测试
-├── docs/                  实验图表及报告生成脚本
-└── 实验报告/              课程报告 PDF 和可编辑 Word
+└── docs/                  实验图表及报告生成脚本
 ```
 
 ## 参考资料
