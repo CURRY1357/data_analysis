@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+.venv/
+outputs/
+reports/
+*.sqlite3
+.DS_Store

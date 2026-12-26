@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>网站日志分析与页面推荐系统</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="app.js"></script>
+</head>
+<body>
+<div class="layout">
+  <aside class="sidebar">
+    <div class="brand"><span class="brand-icon">A</span><span>Access<span class="brand-sub">LAB</span></span></div>
+    <div class="brand-caption">网站日志分析与页面推荐</div>
+    <div class="nav-label">分析工作台</div>
+    <nav aria-label="主要导航">
+      <button class="nav-item active" data-view="overview"><span>▦</span>访问总览</button>
+      <button class="nav-item" data-view="requests"><span>☷</span>访问明细</button>
+      <button class="nav-item" data-view="rules"><span>◇</span>页面关联推荐</button>
+      <button class="nav-item" data-view="details"><span>≡</span>数据口径</button>
+    </nav>
+    <div class="sidebar-bottom"><span class="dot"></span> 本地分析模式<br><small>Apache Arrow · Parquet</small></div>
+  </aside>
+  <main class="main">
+    <header class="topbar"><span>数据分析系统 <b>/</b> <span id="breadcrumb">访问总览</span></span><span class="top-right"><span class="pulse"></span> 离线可运行</span></header>
+    <div class="content">
+      <div class="intro"><div><div class="eyebrow">ACCESS ANALYTICS</div><h1 id="page-title">网站访问分析</h1><p id="page-description">从访问记录到页面推荐，理解数据背后的浏览行为。</p></div><div class="intro-actions"><div class="data-tag" id="dataset-tag">数据加载中</div><button type="button" id="import-button" class="import-button">导入日志并分析</button><input id="log-file" type="file" accept=".log,.txt,.gz" hidden></div></div>
+      <div id="import-status" class="import-status" role="status" aria-live="polite"></div>
+      <div id="error" class="error" role="alert" hidden></div>
+      <section id="overview" class="view active" aria-label="访问总览">
+        <div class="section-head"><h2>核心概览</h2><span id="date-range"></span></div>
+        <div class="metrics">
+          <article class="metric"><div class="metric-name">访问次数 <span>PV</span></div><strong id="pv">—</strong><div class="metric-foot">有效请求总数</div></article>
+          <article class="metric"><div class="metric-name">独立 IP <span>UV</span></div><strong id="uv">—</strong><div class="metric-foot">以 IP 近似，不等于真实人数</div></article>
+          <article class="metric"><div class="metric-name">会话数量 <span>SESSION</span></div><strong id="sessions">—</strong><div class="metric-foot">同一 IP 间隔超过 30 分钟重计</div></article>
+          <article class="metric"><div class="metric-name">请求错误率 <span>ERROR</span></div><strong id="error-rate">—</strong><div class="metric-foot">4xx 与 5xx 占全部请求比例</div></article>
+        </div>
+        <div class="grid primary-grid">
+          <article class="panel chart-panel"><div class="panel-head"><div><h3>访问趋势</h3><p>按日志中的本地日期统计</p></div><span class="panel-chip">每日 PV</span></div><div id="daily-chart" class="chart"></div></article>
+          <article class="panel"><div class="panel-head"><div><h3>浏览器分布</h3><p>根据 User-Agent 识别</p></div></div><div class="donut-wrap"><div id="browser-donut" class="donut"></div><div id="browser-legend" class="legend"></div></div></article>
+        </div>
+        <div class="grid split-grid">
+          <article class="panel"><div class="panel-head"><div><h3>24 小时访问分布</h3><p>各日期相同时段请求量之和</p></div><span class="panel-chip" id="peak-hour">—</span></div><div id="hour-chart" class="chart"></div></article>
+          <article class="panel"><div class="panel-head"><div><h3>热门页面</h3><p>路径已去除查询参数</p></div><span class="panel-chip">Top 7</span></div><div id="pages" class="rank-list"></div></article>
+        </div>
+        <div class="grid split-grid">
+          <article class="panel"><div class="panel-head"><div><h3>HTTP 状态码</h3><p>查看请求是否成功</p></div></div><div id="statuses" class="rank-list compact"></div></article>
+          <article class="panel"><div class="panel-head"><div><h3>操作系统</h3><p>根据 User-Agent 识别</p></div></div><div id="systems" class="rank-list compact"></div></article>
+        </div>
+        <article class="panel ip-panel"><div class="panel-head"><div><h3>来源 IP</h3><p>按有效请求数统计的来源地址</p></div><span class="panel-chip">Top 8</span></div><div class="table-wrap"><table><thead><tr><th>排名</th><th>IP 地址</th><th>访问次数</th><th>占比</th></tr></thead><tbody id="ips"></tbody></table></div></article>
+      </section>
+      <section id="requests" class="view" aria-label="访问明细">
+        <article class="panel"><div class="panel-head rule-controls"><div><h3>最近访问记录</h3><p>展示最近 200 条有效请求，支持按 IP、路径和状态筛选</p></div><div class="request-filters"><label>搜索 <input id="request-search" type="search" placeholder="IP 或页面路径"></label><label>状态 <select id="request-status"><option value="">全部</option><option value="2">2xx 成功</option><option value="3">3xx 重定向</option><option value="4">4xx 客户端错误</option><option value="5">5xx 服务端错误</option></select></label></div></div><div class="table-wrap"><table class="request-table"><thead><tr><th>访问时间</th><th>来源 IP</th><th>请求页面</th><th>状态码</th><th>浏览器</th><th>操作系统</th></tr></thead><tbody id="request-rows"></tbody></table></div><p id="no-requests" class="empty" hidden>当前筛选条件下没有记录。</p></article>
+      </section>
+      <section id="rules" class="view" aria-label="页面关联推荐">
+        <article class="panel"><h3>下一商品页预测 · 时间留出测试</h3>
+          <p id="sample-size"></p><table><thead><tr><th>模型</th><th>首位命中率</th><th>前三命中率</th><th>MRR@3</th></tr></thead><tbody id="evaluation"></tbody></table>
+          <p>按时间跨度前 80% 训练，后 20% 测试。仅保留成功或重定向的商品页，合并连续重复项。MRR@3 按命中名次的倒数计分，未命中计 0。</p></article>
+        <div class="rule-summary"><div><span class="rule-kicker">ASSOCIATION RULES</span><h2>从共同浏览中发现关联</h2><p>以 30 分钟会话为单位，使用 Apriori 统计商品页面的共同出现，生成可解释的页面推荐。</p></div><div class="rule-count"><strong id="rule-count">—</strong><span>条符合阈值的规则</span></div></div>
+        <div class="metrics rule-metrics"><article class="metric"><div class="metric-name">最小支持度</div><strong id="support">—</strong><div class="metric-foot">共同浏览会话占全部会话</div></article><article class="metric"><div class="metric-name">最小置信度</div><strong id="confidence">—</strong><div class="metric-foot">含 A 的会话也含 B 的比例</div></article><article class="metric"><div class="metric-name">最小提升度</div><strong id="lift">—</strong><div class="metric-foot">相对 B 的总体浏览概率</div></article></div>
+        <article class="panel"><div class="panel-head rule-controls"><div><h3>推荐规则</h3><p>点击表头切换排序，按来源页面筛选</p></div><label>筛选来源页面 <select id="source-select"><option value="">全部来源</option></select></label></div><div class="table-wrap"><table class="rule-table"><thead><tr><th>来源页面 A</th><th>推荐页面 B</th><th><button data-sort="support">支持度 ↕</button></th><th><button data-sort="confidence">置信度 ↕</button></th><th><button data-sort="lift">提升度 ↕</button></th><th>共同会话数</th></tr></thead><tbody id="rule-rows"></tbody></table></div><p id="no-rules" class="empty" hidden>当前条件下没有规则。</p></article>
+        <div class="explain"><strong>如何理解：</strong>若规则 A → B 的置信度为 60%，表示在包含 A 的会话中，有 60% 也包含 B；提升度大于 1 表示 B 与 A 同时出现比随机情况下更频繁。关联不能证明因果关系。</div>
+      </section>
+      <section id="details" class="view" aria-label="数据口径">
+        <article class="panel prose"><h2>数据与指标说明</h2><p id="data-source">—</p><h3>统计范围</h3><ul><li>PV：解析成功的 HTTP 请求记录条数。</li><li>独立 IP：有效记录中的不同 IP 数量，只作为 UV 的近似。</li><li>会话：同一 IP 的相邻请求间隔超过 30 分钟时开启新会话；共享 IP 可能使会话合并。</li><li>错误率：HTTP 4xx 和 5xx 请求数除以有效请求数。3xx 在此归入非错误请求。</li><li>路径：去掉查询参数后按页面路径汇总；时区采用日志每条记录的时区。</li></ul><h3>处理流程</h3><p>读取 combined 格式日志并剔除异常行 → 批量写入按日期分区的 Parquet → Apache Arrow 分批扫描聚合 → SQLite 按 IP 和时间排序构造会话 → Apriori 两项集挖掘 → 输出 JSON 供可视化界面读取。</p><p>本系统的 Apriori 实现针对一项到一项的规则；如果需要挖掘更长规则，可继续扩展候选项集与剪枝过程。</p><div id="meta-info"></div></article>
+      </section>
+      <footer>课程实验 · 网站访问分析与页面关联推荐</footer>
+    </div>
+  </main>
+</div>
+</body>
+</html>

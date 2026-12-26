@@ -1,0 +1,2427 @@
+{
+  "evaluation": {
+    "cut": 1797021991,
+    "train": 4568,
+    "test": 1279,
+    "excluded": 0,
+    "samples": 1690,
+    "deep": 409,
+    "rows": [
+      {
+        "name": "热门榜",
+        "hit1": 431,
+        "hit3": 831,
+        "mrr": 0.3716962524654832
+      },
+      {
+        "name": "一阶马尔可夫",
+        "hit1": 1455,
+        "hit3": 1661,
+        "mrr": 0.920611439842209
+      },
+      {
+        "name": "二阶插值",
+        "hit1": 1455,
+        "hit3": 1661,
+        "mrr": 0.9208086785009861
+      }
+    ]
+  },
+  "meta": {
+    "engine": "Apache Arrow / Parquet + SQLite + Apriori",
+    "arrow_version": "25.0.1",
+    "input_file": "access_demo.log.gz",
+    "source_label": "课程演示模拟数据",
+    "run_id": "20261226_132700_524726",
+    "valid_lines": 42287,
+    "invalid_lines": 17,
+    "total_lines": 42304,
+    "date_start": "2026-12-01",
+    "date_end": "2026-12-14",
+    "timezone_note": "按访问日志中的时区读取日期和小时",
+    "elapsed_seconds": 0.958,
+    "batch_size": 10000
+  },
+  "metrics": {
+    "pv": 42287,
+    "uv_ip": 600,
+    "sessions": 7744,
+    "successful_2xx_3xx": 41147,
+    "errors_4xx_5xx": 1140,
+    "error_rate": 0.026959,
+    "bytes": 855782540
+  },
+  "daily": [
+    {
+      "date": "2026-12-01",
+      "count": 2873
+    },
+    {
+      "date": "2026-12-02",
+      "count": 3155
+    },
+    {
+      "date": "2026-12-03",
+      "count": 3193
+    },
+    {
+      "date": "2026-12-04",
+      "count": 2971
+    },
+    {
+      "date": "2026-12-05",
+      "count": 2888
+    },
+    {
+      "date": "2026-12-06",
+      "count": 2912
+    },
+    {
+      "date": "2026-12-07",
+      "count": 3003
+    },
+    {
+      "date": "2026-12-08",
+      "count": 3020
+    },
+    {
+      "date": "2026-12-09",
+      "count": 2943
+    },
+    {
+      "date": "2026-12-10",
+      "count": 2972
+    },
+    {
+      "date": "2026-12-11",
+      "count": 3186
+    },
+    {
+      "date": "2026-12-12",
+      "count": 3056
+    },
+    {
+      "date": "2026-12-13",
+      "count": 3109
+    },
+    {
+      "date": "2026-12-14",
+      "count": 3006
+    }
+  ],
+  "hourly": [
+    {
+      "hour": 0,
+      "count": 146
+    },
+    {
+      "hour": 1,
+      "count": 117
+    },
+    {
+      "hour": 2,
+      "count": 72
+    },
+    {
+      "hour": 3,
+      "count": 101
+    },
+    {
+      "hour": 4,
+      "count": 139
+    },
+    {
+      "hour": 5,
+      "count": 223
+    },
+    {
+      "hour": 6,
+      "count": 439
+    },
+    {
+      "hour": 7,
+      "count": 840
+    },
+    {
+      "hour": 8,
+      "count": 1290
+    },
+    {
+      "hour": 9,
+      "count": 1796
+    },
+    {
+      "hour": 10,
+      "count": 2040
+    },
+    {
+      "hour": 11,
+      "count": 2286
+    },
+    {
+      "hour": 12,
+      "count": 2341
+    },
+    {
+      "hour": 13,
+      "count": 2382
+    },
+    {
+      "hour": 14,
+      "count": 1815
+    },
+    {
+      "hour": 15,
+      "count": 2144
+    },
+    {
+      "hour": 16,
+      "count": 2240
+    },
+    {
+      "hour": 17,
+      "count": 2470
+    },
+    {
+      "hour": 18,
+      "count": 3140
+    },
+    {
+      "hour": 19,
+      "count": 3667
+    },
+    {
+      "hour": 20,
+      "count": 4367
+    },
+    {
+      "hour": 21,
+      "count": 3987
+    },
+    {
+      "hour": 22,
+      "count": 2869
+    },
+    {
+      "hour": 23,
+      "count": 1376
+    }
+  ],
+  "top_pages": [
+    {
+      "name": "/",
+      "count": 7912
+    },
+    {
+      "name": "/cart",
+      "count": 3404
+    },
+    {
+      "name": "/search",
+      "count": 2809
+    },
+    {
+      "name": "/product/phone",
+      "count": 2355
+    },
+    {
+      "name": "/category/phone",
+      "count": 2353
+    },
+    {
+      "name": "/checkout",
+      "count": 1893
+    },
+    {
+      "name": "/product/charger",
+      "count": 1864
+    },
+    {
+      "name": "/product/phone-case",
+      "count": 1858
+    },
+    {
+      "name": "/product/laptop",
+      "count": 1852
+    },
+    {
+      "name": "/category/laptop",
+      "count": 1847
+    },
+    {
+      "name": "/order/success",
+      "count": 1604
+    },
+    {
+      "name": "/category/camera",
+      "count": 1526
+    }
+  ],
+  "top_ips": [
+    {
+      "name": "203.0.113.120",
+      "count": 155
+    },
+    {
+      "name": "192.0.2.91",
+      "count": 134
+    },
+    {
+      "name": "198.51.100.30",
+      "count": 134
+    },
+    {
+      "name": "198.51.100.41",
+      "count": 125
+    },
+    {
+      "name": "198.51.100.99",
+      "count": 123
+    },
+    {
+      "name": "198.51.100.54",
+      "count": 122
+    },
+    {
+      "name": "198.51.100.75",
+      "count": 120
+    },
+    {
+      "name": "203.0.113.67",
+      "count": 119
+    }
+  ],
+  "status_codes": [
+    {
+      "name": "200",
+      "count": 39991
+    },
+    {
+      "name": "301",
+      "count": 1156
+    },
+    {
+      "name": "404",
+      "count": 775
+    },
+    {
+      "name": "500",
+      "count": 240
+    },
+    {
+      "name": "503",
+      "count": 125
+    }
+  ],
+  "browsers": [
+    {
+      "name": "Chrome",
+      "count": 20299
+    },
+    {
+      "name": "Safari",
+      "count": 12553
+    },
+    {
+      "name": "Edge",
+      "count": 4815
+    },
+    {
+      "name": "Firefox",
+      "count": 4620
+    }
+  ],
+  "systems": [
+    {
+      "name": "Windows",
+      "count": 16172
+    },
+    {
+      "name": "Android",
+      "count": 8942
+    },
+    {
+      "name": "iOS",
+      "count": 7001
+    },
+    {
+      "name": "macOS",
+      "count": 5552
+    },
+    {
+      "name": "Linux",
+      "count": 4620
+    }
+  ],
+  "recent_requests": [
+    {
+      "ip": "198.51.100.148",
+      "time": "2026-12-14 23:47:02 +0800",
+      "method": "GET",
+      "path": "/order/success",
+      "status": 200,
+      "browser": "Firefox",
+      "os": "Linux"
+    },
+    {
+      "ip": "198.51.100.148",
+      "time": "2026-12-14 23:46:56 +0800",
+      "method": "GET",
+      "path": "/checkout",
+      "status": 200,
+      "browser": "Firefox",
+      "os": "Linux"
+    },
+    {
+      "ip": "192.0.2.48",
+      "time": "2026-12-14 23:46:49 +0800",
+      "method": "GET",
+      "path": "/order/success",
+      "status": 200,
+      "browser": "Chrome",
+      "os": "Windows"
+    },
+    {
+      "ip": "198.51.100.148",
+      "time": "2026-12-14 23:46:16 +0800",
+      "method": "GET",
+      "path": "/cart",
+      "status": 200,
+      "browser": "Firefox",
+      "os": "Linux"
+    },
+    {
+      "ip": "198.51.100.148",
+      "time": "2026-12-14 23:46:07 +0800",
+      "method": "GET",
+      "path": "/product/laptop-bag",
+      "status": 200,
+      "browser": "Firefox",
+      "os": "Linux"
+    },
+    {
+      "ip": "203.0.113.146",
+      "time": "2026-12-14 23:45:07 +0800",
+      "method": "GET",
+      "path": "/product/speaker",
+      "status": 200,
+      "browser": "Edge",
+      "os": "Windows"
+    },
+    {
+      "ip": "192.0.2.48",
+      "time": "2026-12-14 23:45:03 +0800",
+      "method": "GET",
+      "path": "/checkout",
+      "status": 200,
+      "browser": "Chrome",
+      "os": "Windows"
+    },
+    {
+      "ip": "198.51.100.148",
+      "time": "2026-12-14 23:44:48 +0800",
+      "method": "GET",
+      "path": "/product/laptop",
+      "status": 200,
+      "browser": "Firefox",
+      "os": "Linux"
+    },
+    {
+      "ip": "203.0.113.69",
+      "time": "2026-12-14 23:44:45 +0800",
+      "method": "GET",
+      "path": "/cart",
+      "status": 200,
+      "browser": "Safari",
+      "os": "iOS"
+    },
+    {
+      "ip": "203.0.113.146",
+      "time": "2026-12-14 23:44:00 +0800",
+      "method": "GET",
+      "path": "/category/speaker",
+      "status": 200,
+      "browser": "Edge",
+      "os": "Windows"
+    },
+    {
+      "ip": "192.0.2.48",
+      "time": "2026-12-14 23:43:54 +0800",
+      "method": "GET",
+      "path": "/cart",
+      "status": 200,
+      "browser": "Chrome",
+      "os": "Windows"
+    },
+    {
+      "ip": "203.0.113.69",
+      "time": "2026-12-14 23:43:43 +0800",
+      "method": "GET",
+      "path": "/product/laptop",
+      "status": 200,
+      "browser": "Safari",
+      "os": "iOS"
+    },
+    {
+      "ip": "192.0.2.48",
+      "time": "2026-12-14 23:43:39 +0800",
+      "method": "GET",
+      "path": "/product/phone-case",
+      "status": 200,
+      "browser": "Chrome",
+      "os": "Windows"
+    },
+    {
+      "ip": "192.0.2.48",
+      "time": "2026-12-14 23:43:34 +0800",
+      "method": "GET",
+      "path": "/unavailable",
+      "status": 404,
+      "browser": "Chrome",
+      "os": "Windows"
+    },
+    {
+      "ip": "198.51.100.148",
+      "time": "2026-12-14 23:43:28 +0800",
+      "method": "GET",
+      "path": "/category/laptop",
+      "status": 200,
+      "browser": "Firefox",
+      "os": "Linux"
+    },
+    {
+      "ip": "192.0.2.48",
+      "time": "2026-12-14 23:43:04 +0800",
+      "method": "GET",
+      "path": "/category/phone",
+      "status": 200,
+      "browser": "Chrome",
+      "os": "Windows"
+    },
+    {
+      "ip": "203.0.113.69",
+      "time": "2026-12-14 23:42:53 +0800",
+      "method": "GET",
+      "path": "/category/laptop",
+      "status": 200,
+      "browser": "Safari",
+      "os": "iOS"
+    },
+    {
+      "ip": "203.0.113.146",
+      "time": "2026-12-14 23:42:31 +0800",
+      "method": "GET",
+      "path": "/",
+      "status": 200,
+      "browser": "Edge",
+      "os": "Windows"
+    },
+    {
+      "ip": "198.51.100.148",
+      "time": "2026-12-14 23:42:07 +0800",
+      "method": "GET",
+      "path": "/",
+      "status": 200,
+      "browser": "Firefox",
+      "os": "Linux"
+    },
+    {
+      "ip": "203.0.113.69",
+      "time": "2026-12-14 23:41:57 +0800",
+      "method": "GET",
+      "path": "/search",
+      "status": 200,
+      "browser": "Safari",
+      "os": "iOS"
+    },
+    {
+      "ip": "192.0.2.48",
+      "time": "2026-12-14 23:41:45 +0800",
+      "method": "GET",
+      "path": "/search",
+      "status": 200,
+      "browser": "Chrome",
+      "os": "Windows"
+    },
+    {
+      "ip": "203.0.113.102",
+      "time": "2026-12-14 23:41:41 +0800",
+      "method": "GET",
+      "path": "/product/sd-card",
+      "status": 200,
+      "browser": "Safari",
+      "os": "macOS"
+    },
+    {
+      "ip": "192.0.2.48",
+      "time": "2026-12-14 23:41:40 +0800",
+      "method": "GET",
+      "path": "/",
+      "status": 200,
+      "browser": "Chrome",
+      "os": "Windows"
+    },
+    {
+      "ip": "203.0.113.69",
+      "time": "2026-12-14 23:40:44 +0800",
+      "method": "GET",
+      "path": "/",
+      "status": 200,
+      "browser": "Safari",
+      "os": "iOS"
+    },
+    {
+      "ip": "203.0.113.102",
+      "time": "2026-12-14 23:40:36 +0800",
+      "method": "GET",
+      "path": "/product/camera",
+      "status": 200,
+      "browser": "Safari",
+      "os": "macOS"
+    },
+    {
+      "ip": "198.51.100.200",
+      "time": "2026-12-14 23:39:42 +0800",
+      "method": "GET",
+      "path": "/cart",
+      "status": 301,
+      "browser": "Safari",
+      "os": "iOS"
+    },
+    {
+      "ip": "203.0.113.102",
+      "time": "2026-12-14 23:39:34 +0800",
+      "method": "GET",
+      "path": "/category/camera",
+      "status": 200,
+      "browser": "Safari",
+      "os": "macOS"
+    },
+    {
+      "ip": "198.51.100.48",
+      "time": "2026-12-14 23:39:19 +0800",
+      "method": "GET",
+      "path": "/order/success",
+      "status": 200,
+      "browser": "Edge",
+      "os": "Windows"
+    },
+    {
+      "ip": "198.51.100.200",
+      "time": "2026-12-14 23:39:15 +0800",
+      "method": "GET",
+      "path": "/product/phone-case",
+      "status": 200,
+      "browser": "Safari",
+      "os": "iOS"
+    },
+    {
+      "ip": "198.51.100.48",
+      "time": "2026-12-14 23:39:00 +0800",
+      "method": "GET",
+      "path": "/checkout",
+      "status": 200,
+      "browser": "Edge",
+      "os": "Windows"
+    },
+    {
+      "ip": "198.51.100.48",
+      "time": "2026-12-14 23:38:26 +0800",
+      "method": "GET",
+      "path": "/cart",
+      "status": 200,
+      "browser": "Edge",
+      "os": "Windows"
+    },
+    {
+      "ip": "203.0.113.102",
+      "time": "2026-12-14 23:38:16 +0800",
+      "method": "GET",
+      "path": "/search",
+      "status": 200,
+      "browser": "Safari",
+      "os": "macOS"
+    },
+    {
+      "ip": "198.51.100.200",
+      "time": "2026-12-14 23:38:02 +0800",
+      "method": "GET",
+      "path": "/product/headphones",
+      "status": 200,
+      "browser": "Safari",
+      "os": "iOS"
+    },
+    {
+      "ip": "198.51.100.200",
+      "time": "2026-12-14 23:37:55 +0800",
+      "method": "GET",
+      "path": "/category/headphones",
+      "status": 200,
+      "browser": "Safari",
+      "os": "iOS"
+    },
+    {
+      "ip": "203.0.113.102",
+      "time": "2026-12-14 23:37:10 +0800",
+      "method": "GET",
+      "path": "/",
+      "status": 200,
+      "browser": "Safari",
+      "os": "macOS"
+    },
+    {
+      "ip": "198.51.100.200",
+      "time": "2026-12-14 23:37:07 +0800",
+      "method": "GET",
+      "path": "/",
+      "status": 200,
+      "browser": "Safari",
+      "os": "iOS"
+    },
+    {
+      "ip": "198.51.100.48",
+      "time": "2026-12-14 23:36:50 +0800",
+      "method": "GET",
+      "path": "/product/mouse",
+      "status": 200,
+      "browser": "Edge",
+      "os": "Windows"
+    },
+    {
+      "ip": "198.51.100.48",
+      "time": "2026-12-14 23:36:31 +0800",
+      "method": "GET",
+      "path": "/product/laptop",
+      "status": 200,
+      "browser": "Edge",
+      "os": "Windows"
+    },
+    {
+      "ip": "198.51.100.48",
+      "time": "2026-12-14 23:36:11 +0800",
+      "method": "GET",
+      "path": "/category/laptop",
+      "status": 404,
+      "browser": "Edge",
+      "os": "Windows"
+    },
+    {
+      "ip": "198.51.100.126",
+      "time": "2026-12-14 23:35:26 +0800",
+      "method": "GET",
+      "path": "/order/success",
+      "status": 200,
+      "browser": "Chrome",
+      "os": "Windows"
+    },
+    {
+      "ip": "198.51.100.48",
+      "time": "2026-12-14 23:35:01 +0800",
+      "method": "GET",
+      "path": "/search",
+      "status": 200,
+      "browser": "Edge",
+      "os": "Windows"
+    },
+    {
+      "ip": "198.51.100.48",
+      "time": "2026-12-14 23:34:50 +0800",
+      "method": "GET",
+      "path": "/",
+      "status": 200,
+      "browser": "Edge",
+      "os": "Windows"
+    },
+    {
+      "ip": "198.51.100.126",
+      "time": "2026-12-14 23:34:18 +0800",
+      "method": "GET",
+      "path": "/checkout",
+      "status": 200,
+      "browser": "Chrome",
+      "os": "Windows"
+    },
+    {
+      "ip": "198.51.100.32",
+      "time": "2026-12-14 23:32:57 +0800",
+      "method": "GET",
+      "path": "/order/success",
+      "status": 200,
+      "browser": "Safari",
+      "os": "macOS"
+    },
+    {
+      "ip": "198.51.100.126",
+      "time": "2026-12-14 23:32:38 +0800",
+      "method": "GET",
+      "path": "/cart",
+      "status": 200,
+      "browser": "Chrome",
+      "os": "Windows"
+    },
+    {
+      "ip": "198.51.100.32",
+      "time": "2026-12-14 23:32:31 +0800",
+      "method": "GET",
+      "path": "/checkout",
+      "status": 200,
+      "browser": "Safari",
+      "os": "macOS"
+    },
+    {
+      "ip": "198.51.100.32",
+      "time": "2026-12-14 23:32:12 +0800",
+      "method": "GET",
+      "path": "/cart",
+      "status": 200,
+      "browser": "Safari",
+      "os": "macOS"
+    },
+    {
+      "ip": "198.51.100.126",
+      "time": "2026-12-14 23:32:09 +0800",
+      "method": "GET",
+      "path": "/product/smart-bulb",
+      "status": 200,
+      "browser": "Chrome",
+      "os": "Windows"
+    },
+    {
+      "ip": "198.51.100.32",
+      "time": "2026-12-14 23:31:28 +0800",
+      "method": "GET",
+      "path": "/product/camera-bag",
+      "status": 200,
+      "browser": "Safari",
+      "os": "macOS"
+    },
+    {
+      "ip": "198.51.100.126",
+      "time": "2026-12-14 23:30:54 +0800",
+      "method": "GET",
+      "path": "/product/speaker",
+      "status": 200,
+      "browser": "Chrome",
+      "os": "Windows"
+    },
+    {
+      "ip": "198.51.100.126",
+      "time": "2026-12-14 23:30:00 +0800",
+      "method": "GET",
+      "path": "/category/speaker",
+      "status": 200,
+      "browser": "Chrome",
+      "os": "Windows"
+    },
+    {
+      "ip": "198.51.100.32",
+      "time": "2026-12-14 23:29:55 +0800",
+      "method": "GET",
+      "path": "/product/camera",
+      "status": 200,
+      "browser": "Safari",
+      "os": "macOS"
+    },
+    {
+      "ip": "198.51.100.32",
+      "time": "2026-12-14 23:28:45 +0800",
+      "method": "GET",
+      "path": "/category/camera",
+      "status": 200,
+      "browser": "Safari",
+      "os": "macOS"
+    },
+    {
+      "ip": "198.51.100.126",
+      "time": "2026-12-14 23:28:26 +0800",
+      "method": "GET",
+      "path": "/",
+      "status": 200,
+      "browser": "Chrome",
+      "os": "Windows"
+    },
+    {
+      "ip": "198.51.100.32",
+      "time": "2026-12-14 23:28:06 +0800",
+      "method": "GET",
+      "path": "/search",
+      "status": 200,
+      "browser": "Safari",
+      "os": "macOS"
+    },
+    {
+      "ip": "198.51.100.32",
+      "time": "2026-12-14 23:28:00 +0800",
+      "method": "GET",
+      "path": "/",
+      "status": 200,
+      "browser": "Safari",
+      "os": "macOS"
+    },
+    {
+      "ip": "198.51.100.178",
+      "time": "2026-12-14 23:25:09 +0800",
+      "method": "GET",
+      "path": "/product/speaker",
+      "status": 200,
+      "browser": "Chrome",
+      "os": "Android"
+    },
+    {
+      "ip": "192.0.2.177",
+      "time": "2026-12-14 23:24:43 +0800",
+      "method": "GET",
+      "path": "/help/shipping",
+      "status": 200,
+      "browser": "Edge",
+      "os": "Windows"
+    },
+    {
+      "ip": "192.0.2.177",
+      "time": "2026-12-14 23:24:36 +0800",
+      "method": "GET",
+      "path": "/order/success",
+      "status": 200,
+      "browser": "Edge",
+      "os": "Windows"
+    },
+    {
+      "ip": "198.51.100.178",
+      "time": "2026-12-14 23:23:34 +0800",
+      "method": "GET",
+      "path": "/category/speaker",
+      "status": 200,
+      "browser": "Chrome",
+      "os": "Android"
+    },
+    {
+      "ip": "192.0.2.177",
+      "time": "2026-12-14 23:23:19 +0800",
+      "method": "GET",
+      "path": "/checkout",
+      "status": 200,
+      "browser": "Edge",
+      "os": "Windows"
+    },
+    {
+      "ip": "192.0.2.177",
+      "time": "2026-12-14 23:22:54 +0800",
+      "method": "GET",
+      "path": "/cart",
+      "status": 200,
+      "browser": "Edge",
+      "os": "Windows"
+    },
+    {
+      "ip": "192.0.2.177",
+      "time": "2026-12-14 23:22:48 +0800",
+      "method": "GET",
+      "path": "/product/phone-case",
+      "status": 200,
+      "browser": "Edge",
+      "os": "Windows"
+    },
+    {
+      "ip": "192.0.2.177",
+      "time": "2026-12-14 23:22:41 +0800",
+      "method": "GET",
+      "path": "/product/phone",
+      "status": 301,
+      "browser": "Edge",
+      "os": "Windows"
+    },
+    {
+      "ip": "198.51.100.178",
+      "time": "2026-12-14 23:21:49 +0800",
+      "method": "GET",
+      "path": "/",
+      "status": 200,
+      "browser": "Chrome",
+      "os": "Android"
+    },
+    {
+      "ip": "192.0.2.177",
+      "time": "2026-12-14 23:21:32 +0800",
+      "method": "GET",
+      "path": "/category/phone",
+      "status": 200,
+      "browser": "Edge",
+      "os": "Windows"
+    },
+    {
+      "ip": "192.0.2.177",
+      "time": "2026-12-14 23:21:08 +0800",
+      "method": "GET",
+      "path": "/",
+      "status": 200,
+      "browser": "Edge",
+      "os": "Windows"
+    },
+    {
+      "ip": "203.0.113.86",
+      "time": "2026-12-14 23:19:49 +0800",
+      "method": "GET",
+      "path": "/cart",
+      "status": 200,
+      "browser": "Safari",
+      "os": "macOS"
+    },
+    {
+      "ip": "203.0.113.86",
+      "time": "2026-12-14 23:18:48 +0800",
+      "method": "GET",
+      "path": "/product/charger",
+      "status": 200,
+      "browser": "Safari",
+      "os": "macOS"
+    },
+    {
+      "ip": "203.0.113.86",
+      "time": "2026-12-14 23:17:15 +0800",
+      "method": "GET",
+      "path": "/product/headphones",
+      "status": 200,
+      "browser": "Safari",
+      "os": "macOS"
+    },
+    {
+      "ip": "203.0.113.86",
+      "time": "2026-12-14 23:16:07 +0800",
+      "method": "GET",
+      "path": "/category/headphones",
+      "status": 200,
+      "browser": "Safari",
+      "os": "macOS"
+    },
+    {
+      "ip": "203.0.113.160",
+      "time": "2026-12-14 23:15:37 +0800",
+      "method": "GET",
+      "path": "/help/shipping",
+      "status": 200,
+      "browser": "Edge",
+      "os": "Windows"
+    },
+    {
+      "ip": "203.0.113.160",
+      "time": "2026-12-14 23:15:06 +0800",
+      "method": "GET",
+      "path": "/product/laptop",
+      "status": 200,
+      "browser": "Edge",
+      "os": "Windows"
+    },
+    {
+      "ip": "203.0.113.86",
+      "time": "2026-12-14 23:14:57 +0800",
+      "method": "GET",
+      "path": "/",
+      "status": 200,
+      "browser": "Safari",
+      "os": "macOS"
+    },
+    {
+      "ip": "203.0.113.160",
+      "time": "2026-12-14 23:14:02 +0800",
+      "method": "GET",
+      "path": "/category/laptop",
+      "status": 200,
+      "browser": "Edge",
+      "os": "Windows"
+    },
+    {
+      "ip": "192.0.2.21",
+      "time": "2026-12-14 23:13:52 +0800",
+      "method": "GET",
+      "path": "/product/sd-card",
+      "status": 200,
+      "browser": "Safari",
+      "os": "macOS"
+    },
+    {
+      "ip": "203.0.113.160",
+      "time": "2026-12-14 23:12:34 +0800",
+      "method": "GET",
+      "path": "/",
+      "status": 200,
+      "browser": "Edge",
+      "os": "Windows"
+    },
+    {
+      "ip": "192.0.2.21",
+      "time": "2026-12-14 23:12:09 +0800",
+      "method": "GET",
+      "path": "/product/camera",
+      "status": 200,
+      "browser": "Safari",
+      "os": "macOS"
+    },
+    {
+      "ip": "192.0.2.21",
+      "time": "2026-12-14 23:11:11 +0800",
+      "method": "GET",
+      "path": "/category/camera",
+      "status": 200,
+      "browser": "Safari",
+      "os": "macOS"
+    },
+    {
+      "ip": "192.0.2.95",
+      "time": "2026-12-14 23:11:00 +0800",
+      "method": "GET",
+      "path": "/cart",
+      "status": 200,
+      "browser": "Firefox",
+      "os": "Linux"
+    },
+    {
+      "ip": "203.0.113.68",
+      "time": "2026-12-14 23:10:45 +0800",
+      "method": "GET",
+      "path": "/product/sd-card",
+      "status": 200,
+      "browser": "Firefox",
+      "os": "Linux"
+    },
+    {
+      "ip": "192.0.2.95",
+      "time": "2026-12-14 23:10:36 +0800",
+      "method": "GET",
+      "path": "/product/sd-card",
+      "status": 200,
+      "browser": "Firefox",
+      "os": "Linux"
+    },
+    {
+      "ip": "192.0.2.95",
+      "time": "2026-12-14 23:10:27 +0800",
+      "method": "GET",
+      "path": "/product/camera",
+      "status": 200,
+      "browser": "Firefox",
+      "os": "Linux"
+    },
+    {
+      "ip": "192.0.2.95",
+      "time": "2026-12-14 23:10:05 +0800",
+      "method": "GET",
+      "path": "/category/camera",
+      "status": 200,
+      "browser": "Firefox",
+      "os": "Linux"
+    },
+    {
+      "ip": "192.0.2.21",
+      "time": "2026-12-14 23:09:57 +0800",
+      "method": "GET",
+      "path": "/",
+      "status": 200,
+      "browser": "Safari",
+      "os": "macOS"
+    },
+    {
+      "ip": "192.0.2.95",
+      "time": "2026-12-14 23:09:53 +0800",
+      "method": "GET",
+      "path": "/",
+      "status": 200,
+      "browser": "Firefox",
+      "os": "Linux"
+    },
+    {
+      "ip": "203.0.113.68",
+      "time": "2026-12-14 23:09:10 +0800",
+      "method": "GET",
+      "path": "/product/camera",
+      "status": 200,
+      "browser": "Firefox",
+      "os": "Linux"
+    },
+    {
+      "ip": "203.0.113.68",
+      "time": "2026-12-14 23:08:13 +0800",
+      "method": "GET",
+      "path": "/category/camera",
+      "status": 200,
+      "browser": "Firefox",
+      "os": "Linux"
+    },
+    {
+      "ip": "203.0.113.68",
+      "time": "2026-12-14 23:07:34 +0800",
+      "method": "GET",
+      "path": "/search",
+      "status": 200,
+      "browser": "Firefox",
+      "os": "Linux"
+    },
+    {
+      "ip": "203.0.113.68",
+      "time": "2026-12-14 23:06:26 +0800",
+      "method": "GET",
+      "path": "/",
+      "status": 200,
+      "browser": "Firefox",
+      "os": "Linux"
+    },
+    {
+      "ip": "198.51.100.17",
+      "time": "2026-12-14 23:02:58 +0800",
+      "method": "GET",
+      "path": "/product/sd-card",
+      "status": 200,
+      "browser": "Safari",
+      "os": "macOS"
+    },
+    {
+      "ip": "198.51.100.17",
+      "time": "2026-12-14 23:01:25 +0800",
+      "method": "GET",
+      "path": "/product/camera",
+      "status": 200,
+      "browser": "Safari",
+      "os": "macOS"
+    },
+    {
+      "ip": "192.0.2.193",
+      "time": "2026-12-14 23:00:44 +0800",
+      "method": "GET",
+      "path": "/help/shipping",
+      "status": 200,
+      "browser": "Safari",
+      "os": "macOS"
+    },
+    {
+      "ip": "192.0.2.40",
+      "time": "2026-12-14 23:00:23 +0800",
+      "method": "GET",
+      "path": "/product/phone-case",
+      "status": 200,
+      "browser": "Chrome",
+      "os": "Android"
+    },
+    {
+      "ip": "192.0.2.193",
+      "time": "2026-12-14 23:00:07 +0800",
+      "method": "GET",
+      "path": "/order/success",
+      "status": 200,
+      "browser": "Safari",
+      "os": "macOS"
+    },
+    {
+      "ip": "198.51.100.17",
+      "time": "2026-12-14 22:59:42 +0800",
+      "method": "GET",
+      "path": "/category/camera",
+      "status": 200,
+      "browser": "Safari",
+      "os": "macOS"
+    },
+    {
+      "ip": "192.0.2.40",
+      "time": "2026-12-14 22:59:07 +0800",
+      "method": "GET",
+      "path": "/product/phone",
+      "status": 200,
+      "browser": "Chrome",
+      "os": "Android"
+    },
+    {
+      "ip": "198.51.100.17",
+      "time": "2026-12-14 22:58:32 +0800",
+      "method": "GET",
+      "path": "/",
+      "status": 200,
+      "browser": "Safari",
+      "os": "macOS"
+    },
+    {
+      "ip": "203.0.113.82",
+      "time": "2026-12-14 22:58:32 +0800",
+      "method": "GET",
+      "path": "/order/success",
+      "status": 200,
+      "browser": "Chrome",
+      "os": "Windows"
+    },
+    {
+      "ip": "198.51.100.127",
+      "time": "2026-12-14 22:58:31 +0800",
+      "method": "GET",
+      "path": "/product/phone",
+      "status": 200,
+      "browser": "Chrome",
+      "os": "Windows"
+    },
+    {
+      "ip": "192.0.2.193",
+      "time": "2026-12-14 22:58:26 +0800",
+      "method": "GET",
+      "path": "/checkout",
+      "status": 200,
+      "browser": "Safari",
+      "os": "macOS"
+    },
+    {
+      "ip": "198.51.100.137",
+      "time": "2026-12-14 22:58:06 +0800",
+      "method": "GET",
+      "path": "/checkout",
+      "status": 200,
+      "browser": "Chrome",
+      "os": "Windows"
+    },
+    {
+      "ip": "192.0.2.40",
+      "time": "2026-12-14 22:58:04 +0800",
+      "method": "GET",
+      "path": "/category/phone",
+      "status": 200,
+      "browser": "Chrome",
+      "os": "Android"
+    },
+    {
+      "ip": "203.0.113.82",
+      "time": "2026-12-14 22:57:38 +0800",
+      "method": "GET",
+      "path": "/checkout",
+      "status": 200,
+      "browser": "Chrome",
+      "os": "Windows"
+    },
+    {
+      "ip": "192.0.2.193",
+      "time": "2026-12-14 22:57:30 +0800",
+      "method": "GET",
+      "path": "/cart",
+      "status": 200,
+      "browser": "Safari",
+      "os": "macOS"
+    },
+    {
+      "ip": "198.51.100.137",
+      "time": "2026-12-14 22:57:22 +0800",
+      "method": "GET",
+      "path": "/cart",
+      "status": 200,
+      "browser": "Chrome",
+      "os": "Windows"
+    },
+    {
+      "ip": "198.51.100.137",
+      "time": "2026-12-14 22:57:06 +0800",
+      "method": "GET",
+      "path": "/product/sd-card",
+      "status": 200,
+      "browser": "Chrome",
+      "os": "Windows"
+    },
+    {
+      "ip": "198.51.100.137",
+      "time": "2026-12-14 22:56:56 +0800",
+      "method": "GET",
+      "path": "/product/camera",
+      "status": 200,
+      "browser": "Chrome",
+      "os": "Windows"
+    },
+    {
+      "ip": "198.51.100.127",
+      "time": "2026-12-14 22:56:51 +0800",
+      "method": "GET",
+      "path": "/category/phone",
+      "status": 200,
+      "browser": "Chrome",
+      "os": "Windows"
+    },
+    {
+      "ip": "203.0.113.82",
+      "time": "2026-12-14 22:56:49 +0800",
+      "method": "GET",
+      "path": "/cart",
+      "status": 200,
+      "browser": "Chrome",
+      "os": "Windows"
+    },
+    {
+      "ip": "198.51.100.137",
+      "time": "2026-12-14 22:56:45 +0800",
+      "method": "GET",
+      "path": "/category/camera",
+      "status": 301,
+      "browser": "Chrome",
+      "os": "Windows"
+    },
+    {
+      "ip": "192.0.2.193",
+      "time": "2026-12-14 22:56:33 +0800",
+      "method": "GET",
+      "path": "/product/mouse",
+      "status": 200,
+      "browser": "Safari",
+      "os": "macOS"
+    },
+    {
+      "ip": "192.0.2.40",
+      "time": "2026-12-14 22:56:25 +0800",
+      "method": "GET",
+      "path": "/",
+      "status": 200,
+      "browser": "Chrome",
+      "os": "Android"
+    },
+    {
+      "ip": "203.0.113.82",
+      "time": "2026-12-14 22:56:19 +0800",
+      "method": "GET",
+      "path": "/product/speaker",
+      "status": 200,
+      "browser": "Chrome",
+      "os": "Windows"
+    },
+    {
+      "ip": "192.0.2.193",
+      "time": "2026-12-14 22:55:48 +0800",
+      "method": "GET",
+      "path": "/product/laptop",
+      "status": 200,
+      "browser": "Safari",
+      "os": "macOS"
+    },
+    {
+      "ip": "203.0.113.82",
+      "time": "2026-12-14 22:55:48 +0800",
+      "method": "GET",
+      "path": "/category/speaker",
+      "status": 200,
+      "browser": "Chrome",
+      "os": "Windows"
+    },
+    {
+      "ip": "198.51.100.127",
+      "time": "2026-12-14 22:55:34 +0800",
+      "method": "GET",
+      "path": "/",
+      "status": 200,
+      "browser": "Chrome",
+      "os": "Windows"
+    },
+    {
+      "ip": "198.51.100.137",
+      "time": "2026-12-14 22:55:07 +0800",
+      "method": "GET",
+      "path": "/search",
+      "status": 200,
+      "browser": "Chrome",
+      "os": "Windows"
+    },
+    {
+      "ip": "192.0.2.193",
+      "time": "2026-12-14 22:54:56 +0800",
+      "method": "GET",
+      "path": "/category/laptop",
+      "status": 404,
+      "browser": "Safari",
+      "os": "macOS"
+    },
+    {
+      "ip": "198.51.100.137",
+      "time": "2026-12-14 22:54:46 +0800",
+      "method": "GET",
+      "path": "/",
+      "status": 200,
+      "browser": "Chrome",
+      "os": "Windows"
+    },
+    {
+      "ip": "203.0.113.82",
+      "time": "2026-12-14 22:54:04 +0800",
+      "method": "GET",
+      "path": "/",
+      "status": 200,
+      "browser": "Chrome",
+      "os": "Windows"
+    },
+    {
+      "ip": "192.0.2.193",
+      "time": "2026-12-14 22:53:23 +0800",
+      "method": "GET",
+      "path": "/",
+      "status": 200,
+      "browser": "Safari",
+      "os": "macOS"
+    },
+    {
+      "ip": "192.0.2.153",
+      "time": "2026-12-14 22:51:33 +0800",
+      "method": "GET",
+      "path": "/cart",
+      "status": 200,
+      "browser": "Chrome",
+      "os": "Windows"
+    },
+    {
+      "ip": "192.0.2.189",
+      "time": "2026-12-14 22:51:28 +0800",
+      "method": "GET",
+      "path": "/product/camera-bag",
+      "status": 200,
+      "browser": "Safari",
+      "os": "iOS"
+    },
+    {
+      "ip": "192.0.2.85",
+      "time": "2026-12-14 22:50:31 +0800",
+      "method": "GET",
+      "path": "/checkout",
+      "status": 200,
+      "browser": "Safari",
+      "os": "iOS"
+    },
+    {
+      "ip": "192.0.2.85",
+      "time": "2026-12-14 22:50:15 +0800",
+      "method": "GET",
+      "path": "/cart",
+      "status": 200,
+      "browser": "Safari",
+      "os": "iOS"
+    },
+    {
+      "ip": "192.0.2.189",
+      "time": "2026-12-14 22:49:58 +0800",
+      "method": "GET",
+      "path": "/product/camera",
+      "status": 200,
+      "browser": "Safari",
+      "os": "iOS"
+    },
+    {
+      "ip": "192.0.2.153",
+      "time": "2026-12-14 22:49:54 +0800",
+      "method": "GET",
+      "path": "/product/sd-card",
+      "status": 200,
+      "browser": "Chrome",
+      "os": "Windows"
+    },
+    {
+      "ip": "198.51.100.85",
+      "time": "2026-12-14 22:49:39 +0800",
+      "method": "GET",
+      "path": "/order/success",
+      "status": 200,
+      "browser": "Edge",
+      "os": "Windows"
+    },
+    {
+      "ip": "192.0.2.85",
+      "time": "2026-12-14 22:48:57 +0800",
+      "method": "GET",
+      "path": "/product/charger",
+      "status": 200,
+      "browser": "Safari",
+      "os": "iOS"
+    },
+    {
+      "ip": "192.0.2.189",
+      "time": "2026-12-14 22:48:43 +0800",
+      "method": "GET",
+      "path": "/category/camera",
+      "status": 301,
+      "browser": "Safari",
+      "os": "iOS"
+    },
+    {
+      "ip": "198.51.100.85",
+      "time": "2026-12-14 22:48:35 +0800",
+      "method": "GET",
+      "path": "/checkout",
+      "status": 200,
+      "browser": "Edge",
+      "os": "Windows"
+    },
+    {
+      "ip": "192.0.2.189",
+      "time": "2026-12-14 22:48:29 +0800",
+      "method": "GET",
+      "path": "/",
+      "status": 200,
+      "browser": "Safari",
+      "os": "iOS"
+    },
+    {
+      "ip": "192.0.2.85",
+      "time": "2026-12-14 22:48:11 +0800",
+      "method": "GET",
+      "path": "/product/phone-case",
+      "status": 200,
+      "browser": "Safari",
+      "os": "iOS"
+    },
+    {
+      "ip": "192.0.2.153",
+      "time": "2026-12-14 22:48:04 +0800",
+      "method": "GET",
+      "path": "/product/camera",
+      "status": 200,
+      "browser": "Chrome",
+      "os": "Windows"
+    },
+    {
+      "ip": "192.0.2.85",
+      "time": "2026-12-14 22:47:51 +0800",
+      "method": "GET",
+      "path": "/product/phone",
+      "status": 200,
+      "browser": "Safari",
+      "os": "iOS"
+    },
+    {
+      "ip": "198.51.100.77",
+      "time": "2026-12-14 22:47:07 +0800",
+      "method": "GET",
+      "path": "/product/sd-card",
+      "status": 200,
+      "browser": "Chrome",
+      "os": "Windows"
+    },
+    {
+      "ip": "198.51.100.85",
+      "time": "2026-12-14 22:46:47 +0800",
+      "method": "GET",
+      "path": "/cart",
+      "status": 200,
+      "browser": "Edge",
+      "os": "Windows"
+    },
+    {
+      "ip": "192.0.2.153",
+      "time": "2026-12-14 22:46:24 +0800",
+      "method": "GET",
+      "path": "/category/camera",
+      "status": 200,
+      "browser": "Chrome",
+      "os": "Windows"
+    },
+    {
+      "ip": "192.0.2.85",
+      "time": "2026-12-14 22:46:23 +0800",
+      "method": "GET",
+      "path": "/category/phone",
+      "status": 200,
+      "browser": "Safari",
+      "os": "iOS"
+    },
+    {
+      "ip": "203.0.113.33",
+      "time": "2026-12-14 22:46:16 +0800",
+      "method": "GET",
+      "path": "/product/phone-case",
+      "status": 200,
+      "browser": "Edge",
+      "os": "Windows"
+    },
+    {
+      "ip": "198.51.100.77",
+      "time": "2026-12-14 22:46:15 +0800",
+      "method": "GET",
+      "path": "/product/camera",
+      "status": 200,
+      "browser": "Chrome",
+      "os": "Windows"
+    },
+    {
+      "ip": "198.51.100.85",
+      "time": "2026-12-14 22:46:10 +0800",
+      "method": "GET",
+      "path": "/product/camera-bag",
+      "status": 200,
+      "browser": "Edge",
+      "os": "Windows"
+    },
+    {
+      "ip": "192.0.2.85",
+      "time": "2026-12-14 22:45:52 +0800",
+      "method": "GET",
+      "path": "/",
+      "status": 200,
+      "browser": "Safari",
+      "os": "iOS"
+    },
+    {
+      "ip": "203.0.113.33",
+      "time": "2026-12-14 22:45:46 +0800",
+      "method": "GET",
+      "path": "/product/phone",
+      "status": 200,
+      "browser": "Edge",
+      "os": "Windows"
+    },
+    {
+      "ip": "203.0.113.58",
+      "time": "2026-12-14 22:45:37 +0800",
+      "method": "GET",
+      "path": "/order/success",
+      "status": 200,
+      "browser": "Safari",
+      "os": "iOS"
+    },
+    {
+      "ip": "198.51.100.85",
+      "time": "2026-12-14 22:45:21 +0800",
+      "method": "GET",
+      "path": "/product/camera",
+      "status": 200,
+      "browser": "Edge",
+      "os": "Windows"
+    },
+    {
+      "ip": "198.51.100.77",
+      "time": "2026-12-14 22:45:20 +0800",
+      "method": "GET",
+      "path": "/category/camera",
+      "status": 200,
+      "browser": "Chrome",
+      "os": "Windows"
+    },
+    {
+      "ip": "198.51.100.85",
+      "time": "2026-12-14 22:45:10 +0800",
+      "method": "GET",
+      "path": "/category/camera",
+      "status": 200,
+      "browser": "Edge",
+      "os": "Windows"
+    },
+    {
+      "ip": "203.0.113.58",
+      "time": "2026-12-14 22:45:07 +0800",
+      "method": "GET",
+      "path": "/checkout",
+      "status": 200,
+      "browser": "Safari",
+      "os": "iOS"
+    },
+    {
+      "ip": "192.0.2.153",
+      "time": "2026-12-14 22:44:51 +0800",
+      "method": "GET",
+      "path": "/",
+      "status": 200,
+      "browser": "Chrome",
+      "os": "Windows"
+    },
+    {
+      "ip": "203.0.113.58",
+      "time": "2026-12-14 22:44:26 +0800",
+      "method": "GET",
+      "path": "/cart",
+      "status": 200,
+      "browser": "Safari",
+      "os": "iOS"
+    },
+    {
+      "ip": "203.0.113.33",
+      "time": "2026-12-14 22:44:11 +0800",
+      "method": "GET",
+      "path": "/category/phone",
+      "status": 200,
+      "browser": "Edge",
+      "os": "Windows"
+    },
+    {
+      "ip": "203.0.113.60",
+      "time": "2026-12-14 22:44:04 +0800",
+      "method": "GET",
+      "path": "/cart",
+      "status": 200,
+      "browser": "Chrome",
+      "os": "Windows"
+    },
+    {
+      "ip": "198.51.100.77",
+      "time": "2026-12-14 22:43:53 +0800",
+      "method": "GET",
+      "path": "/",
+      "status": 200,
+      "browser": "Chrome",
+      "os": "Windows"
+    },
+    {
+      "ip": "203.0.113.60",
+      "time": "2026-12-14 22:43:50 +0800",
+      "method": "GET",
+      "path": "/product/laptop-bag",
+      "status": 200,
+      "browser": "Chrome",
+      "os": "Windows"
+    },
+    {
+      "ip": "203.0.113.55",
+      "time": "2026-12-14 22:43:43 +0800",
+      "method": "GET",
+      "path": "/cart",
+      "status": 200,
+      "browser": "Safari",
+      "os": "iOS"
+    },
+    {
+      "ip": "203.0.113.58",
+      "time": "2026-12-14 22:43:39 +0800",
+      "method": "GET",
+      "path": "/product/mouse",
+      "status": 200,
+      "browser": "Safari",
+      "os": "iOS"
+    },
+    {
+      "ip": "198.51.100.85",
+      "time": "2026-12-14 22:43:30 +0800",
+      "method": "GET",
+      "path": "/search",
+      "status": 200,
+      "browser": "Edge",
+      "os": "Windows"
+    },
+    {
+      "ip": "203.0.113.60",
+      "time": "2026-12-14 22:43:14 +0800",
+      "method": "GET",
+      "path": "/product/mouse",
+      "status": 200,
+      "browser": "Chrome",
+      "os": "Windows"
+    },
+    {
+      "ip": "203.0.113.55",
+      "time": "2026-12-14 22:43:12 +0800",
+      "method": "GET",
+      "path": "/product/smart-bulb",
+      "status": 200,
+      "browser": "Safari",
+      "os": "iOS"
+    },
+    {
+      "ip": "203.0.113.50",
+      "time": "2026-12-14 22:43:05 +0800",
+      "method": "GET",
+      "path": "/cart",
+      "status": 200,
+      "browser": "Safari",
+      "os": "iOS"
+    },
+    {
+      "ip": "203.0.113.55",
+      "time": "2026-12-14 22:43:05 +0800",
+      "method": "GET",
+      "path": "/product/speaker",
+      "status": 200,
+      "browser": "Safari",
+      "os": "iOS"
+    },
+    {
+      "ip": "203.0.113.60",
+      "time": "2026-12-14 22:43:04 +0800",
+      "method": "GET",
+      "path": "/product/laptop",
+      "status": 200,
+      "browser": "Chrome",
+      "os": "Windows"
+    },
+    {
+      "ip": "203.0.113.60",
+      "time": "2026-12-14 22:42:48 +0800",
+      "method": "GET",
+      "path": "/category/laptop",
+      "status": 200,
+      "browser": "Chrome",
+      "os": "Windows"
+    },
+    {
+      "ip": "198.51.100.184",
+      "time": "2026-12-14 22:42:39 +0800",
+      "method": "GET",
+      "path": "/product/sd-card",
+      "status": 200,
+      "browser": "Safari",
+      "os": "iOS"
+    },
+    {
+      "ip": "198.51.100.85",
+      "time": "2026-12-14 22:42:32 +0800",
+      "method": "GET",
+      "path": "/",
+      "status": 200,
+      "browser": "Edge",
+      "os": "Windows"
+    },
+    {
+      "ip": "198.51.100.184",
+      "time": "2026-12-14 22:42:32 +0800",
+      "method": "GET",
+      "path": "/product/camera",
+      "status": 200,
+      "browser": "Safari",
+      "os": "iOS"
+    },
+    {
+      "ip": "203.0.113.33",
+      "time": "2026-12-14 22:42:26 +0800",
+      "method": "GET",
+      "path": "/search",
+      "status": 200,
+      "browser": "Edge",
+      "os": "Windows"
+    },
+    {
+      "ip": "203.0.113.55",
+      "time": "2026-12-14 22:42:15 +0800",
+      "method": "GET",
+      "path": "/category/speaker",
+      "status": 200,
+      "browser": "Safari",
+      "os": "iOS"
+    },
+    {
+      "ip": "203.0.113.58",
+      "time": "2026-12-14 22:42:14 +0800",
+      "method": "GET",
+      "path": "/product/laptop",
+      "status": 301,
+      "browser": "Safari",
+      "os": "iOS"
+    },
+    {
+      "ip": "203.0.113.58",
+      "time": "2026-12-14 22:42:06 +0800",
+      "method": "GET",
+      "path": "/category/laptop",
+      "status": 200,
+      "browser": "Safari",
+      "os": "iOS"
+    },
+    {
+      "ip": "203.0.113.55",
+      "time": "2026-12-14 22:42:05 +0800",
+      "method": "GET",
+      "path": "/",
+      "status": 200,
+      "browser": "Safari",
+      "os": "iOS"
+    },
+    {
+      "ip": "203.0.113.50",
+      "time": "2026-12-14 22:41:58 +0800",
+      "method": "GET",
+      "path": "/product/charger",
+      "status": 200,
+      "browser": "Safari",
+      "os": "iOS"
+    },
+    {
+      "ip": "203.0.113.60",
+      "time": "2026-12-14 22:41:53 +0800",
+      "method": "GET",
+      "path": "/",
+      "status": 200,
+      "browser": "Chrome",
+      "os": "Windows"
+    },
+    {
+      "ip": "198.51.100.184",
+      "time": "2026-12-14 22:41:47 +0800",
+      "method": "GET",
+      "path": "/category/camera",
+      "status": 200,
+      "browser": "Safari",
+      "os": "iOS"
+    },
+    {
+      "ip": "203.0.113.33",
+      "time": "2026-12-14 22:41:41 +0800",
+      "method": "GET",
+      "path": "/",
+      "status": 200,
+      "browser": "Edge",
+      "os": "Windows"
+    },
+    {
+      "ip": "203.0.113.58",
+      "time": "2026-12-14 22:41:40 +0800",
+      "method": "GET",
+      "path": "/",
+      "status": 200,
+      "browser": "Safari",
+      "os": "iOS"
+    },
+    {
+      "ip": "203.0.113.50",
+      "time": "2026-12-14 22:41:01 +0800",
+      "method": "GET",
+      "path": "/product/phone-case",
+      "status": 200,
+      "browser": "Safari",
+      "os": "iOS"
+    },
+    {
+      "ip": "198.51.100.184",
+      "time": "2026-12-14 22:40:54 +0800",
+      "method": "GET",
+      "path": "/search",
+      "status": 200,
+      "browser": "Safari",
+      "os": "iOS"
+    },
+    {
+      "ip": "192.0.2.84",
+      "time": "2026-12-14 22:40:14 +0800",
+      "method": "GET",
+      "path": "/order/success",
+      "status": 200,
+      "browser": "Chrome",
+      "os": "Windows"
+    },
+    {
+      "ip": "198.51.100.184",
+      "time": "2026-12-14 22:40:01 +0800",
+      "method": "GET",
+      "path": "/",
+      "status": 200,
+      "browser": "Safari",
+      "os": "iOS"
+    },
+    {
+      "ip": "203.0.113.50",
+      "time": "2026-12-14 22:39:30 +0800",
+      "method": "GET",
+      "path": "/product/phone",
+      "status": 200,
+      "browser": "Safari",
+      "os": "iOS"
+    },
+    {
+      "ip": "192.0.2.84",
+      "time": "2026-12-14 22:39:27 +0800",
+      "method": "GET",
+      "path": "/checkout",
+      "status": 200,
+      "browser": "Chrome",
+      "os": "Windows"
+    },
+    {
+      "ip": "203.0.113.50",
+      "time": "2026-12-14 22:38:31 +0800",
+      "method": "GET",
+      "path": "/category/phone",
+      "status": 200,
+      "browser": "Safari",
+      "os": "iOS"
+    },
+    {
+      "ip": "192.0.2.84",
+      "time": "2026-12-14 22:38:24 +0800",
+      "method": "GET",
+      "path": "/cart",
+      "status": 200,
+      "browser": "Chrome",
+      "os": "Windows"
+    },
+    {
+      "ip": "203.0.113.109",
+      "time": "2026-12-14 22:38:14 +0800",
+      "method": "GET",
+      "path": "/product/charger",
+      "status": 200,
+      "browser": "Safari",
+      "os": "macOS"
+    },
+    {
+      "ip": "192.0.2.19",
+      "time": "2026-12-14 22:38:08 +0800",
+      "method": "GET",
+      "path": "/product/phone-case",
+      "status": 200,
+      "browser": "Edge",
+      "os": "Windows"
+    },
+    {
+      "ip": "192.0.2.82",
+      "time": "2026-12-14 22:37:51 +0800",
+      "method": "GET",
+      "path": "/product/phone-case",
+      "status": 200,
+      "browser": "Chrome",
+      "os": "Windows"
+    },
+    {
+      "ip": "192.0.2.19",
+      "time": "2026-12-14 22:37:01 +0800",
+      "method": "GET",
+      "path": "/product/phone",
+      "status": 200,
+      "browser": "Edge",
+      "os": "Windows"
+    },
+    {
+      "ip": "192.0.2.82",
+      "time": "2026-12-14 22:36:59 +0800",
+      "method": "GET",
+      "path": "/product/charger",
+      "status": 200,
+      "browser": "Chrome",
+      "os": "Windows"
+    },
+    {
+      "ip": "203.0.113.109",
+      "time": "2026-12-14 22:36:55 +0800",
+      "method": "GET",
+      "path": "/product/headphones",
+      "status": 200,
+      "browser": "Safari",
+      "os": "macOS"
+    },
+    {
+      "ip": "192.0.2.84",
+      "time": "2026-12-14 22:36:53 +0800",
+      "method": "GET",
+      "path": "/product/phone",
+      "status": 200,
+      "browser": "Chrome",
+      "os": "Windows"
+    },
+    {
+      "ip": "203.0.113.50",
+      "time": "2026-12-14 22:36:50 +0800",
+      "method": "GET",
+      "path": "/search",
+      "status": 200,
+      "browser": "Safari",
+      "os": "iOS"
+    },
+    {
+      "ip": "192.0.2.82",
+      "time": "2026-12-14 22:36:41 +0800",
+      "method": "GET",
+      "path": "/product/headphones",
+      "status": 200,
+      "browser": "Chrome",
+      "os": "Windows"
+    },
+    {
+      "ip": "192.0.2.84",
+      "time": "2026-12-14 22:36:33 +0800",
+      "method": "GET",
+      "path": "/category/phone",
+      "status": 200,
+      "browser": "Chrome",
+      "os": "Windows"
+    },
+    {
+      "ip": "192.0.2.84",
+      "time": "2026-12-14 22:35:56 +0800",
+      "method": "GET",
+      "path": "/search",
+      "status": 200,
+      "browser": "Chrome",
+      "os": "Windows"
+    },
+    {
+      "ip": "203.0.113.109",
+      "time": "2026-12-14 22:35:46 +0800",
+      "method": "GET",
+      "path": "/category/headphones",
+      "status": 200,
+      "browser": "Safari",
+      "os": "macOS"
+    },
+    {
+      "ip": "192.0.2.82",
+      "time": "2026-12-14 22:35:44 +0800",
+      "method": "GET",
+      "path": "/category/headphones",
+      "status": 200,
+      "browser": "Chrome",
+      "os": "Windows"
+    },
+    {
+      "ip": "192.0.2.84",
+      "time": "2026-12-14 22:35:43 +0800",
+      "method": "GET",
+      "path": "/",
+      "status": 200,
+      "browser": "Chrome",
+      "os": "Windows"
+    }
+  ],
+  "association": {
+    "definition": "IP相同且相邻请求间隔不超过30分钟为同一会话；仅统计2xx/3xx的/product/页面；每会话每页面只计一次。",
+    "session_count": 7744,
+    "min_support": 0.025,
+    "min_confidence": 0.2,
+    "min_lift": 1.1,
+    "rules": [
+      {
+        "source": "/product/smart-bulb",
+        "target": "/product/speaker",
+        "support": 0.099819,
+        "confidence": 0.973552,
+        "lift": 6.510521,
+        "joint_sessions": 773,
+        "source_sessions": 794,
+        "target_sessions": 1158
+      },
+      {
+        "source": "/product/speaker",
+        "target": "/product/smart-bulb",
+        "support": 0.099819,
+        "confidence": 0.66753,
+        "lift": 6.510521,
+        "joint_sessions": 773,
+        "source_sessions": 1158,
+        "target_sessions": 794
+      },
+      {
+        "source": "/product/camera-bag",
+        "target": "/product/camera",
+        "support": 0.059917,
+        "confidence": 0.983051,
+        "lift": 5.085335,
+        "joint_sessions": 464,
+        "source_sessions": 472,
+        "target_sessions": 1497
+      },
+      {
+        "source": "/product/camera",
+        "target": "/product/camera-bag",
+        "support": 0.059917,
+        "confidence": 0.309953,
+        "lift": 5.085335,
+        "joint_sessions": 464,
+        "source_sessions": 1497,
+        "target_sessions": 472
+      },
+      {
+        "source": "/product/sd-card",
+        "target": "/product/camera",
+        "support": 0.126162,
+        "confidence": 0.98191,
+        "lift": 5.079431,
+        "joint_sessions": 977,
+        "source_sessions": 995,
+        "target_sessions": 1497
+      },
+      {
+        "source": "/product/camera",
+        "target": "/product/sd-card",
+        "support": 0.126162,
+        "confidence": 0.652639,
+        "lift": 5.079431,
+        "joint_sessions": 977,
+        "source_sessions": 1497,
+        "target_sessions": 995
+      },
+      {
+        "source": "/product/camera-bag",
+        "target": "/product/sd-card",
+        "support": 0.038481,
+        "confidence": 0.631356,
+        "lift": 4.913789,
+        "joint_sessions": 298,
+        "source_sessions": 472,
+        "target_sessions": 995
+      },
+      {
+        "source": "/product/sd-card",
+        "target": "/product/camera-bag",
+        "support": 0.038481,
+        "confidence": 0.299497,
+        "lift": 4.913789,
+        "joint_sessions": 298,
+        "source_sessions": 995,
+        "target_sessions": 472
+      },
+      {
+        "source": "/product/laptop-bag",
+        "target": "/product/mouse",
+        "support": 0.050362,
+        "confidence": 0.661017,
+        "lift": 4.234008,
+        "joint_sessions": 390,
+        "source_sessions": 590,
+        "target_sessions": 1209
+      },
+      {
+        "source": "/product/mouse",
+        "target": "/product/laptop-bag",
+        "support": 0.050362,
+        "confidence": 0.322581,
+        "lift": 4.234008,
+        "joint_sessions": 390,
+        "source_sessions": 1209,
+        "target_sessions": 590
+      },
+      {
+        "source": "/product/mouse",
+        "target": "/product/laptop",
+        "support": 0.153151,
+        "confidence": 0.980976,
+        "lift": 4.19706,
+        "joint_sessions": 1186,
+        "source_sessions": 1209,
+        "target_sessions": 1810
+      },
+      {
+        "source": "/product/laptop",
+        "target": "/product/mouse",
+        "support": 0.153151,
+        "confidence": 0.655249,
+        "lift": 4.19706,
+        "joint_sessions": 1186,
+        "source_sessions": 1810,
+        "target_sessions": 1209
+      },
+      {
+        "source": "/product/laptop-bag",
+        "target": "/product/laptop",
+        "support": 0.074638,
+        "confidence": 0.979661,
+        "lift": 4.191434,
+        "joint_sessions": 578,
+        "source_sessions": 590,
+        "target_sessions": 1810
+      },
+      {
+        "source": "/product/laptop",
+        "target": "/product/laptop-bag",
+        "support": 0.074638,
+        "confidence": 0.319337,
+        "lift": 4.191434,
+        "joint_sessions": 578,
+        "source_sessions": 1810,
+        "target_sessions": 590
+      },
+      {
+        "source": "/product/headphones",
+        "target": "/product/charger",
+        "support": 0.084194,
+        "confidence": 0.654618,
+        "lift": 2.791501,
+        "joint_sessions": 652,
+        "source_sessions": 996,
+        "target_sessions": 1816
+      },
+      {
+        "source": "/product/charger",
+        "target": "/product/headphones",
+        "support": 0.084194,
+        "confidence": 0.359031,
+        "lift": 2.791501,
+        "joint_sessions": 652,
+        "source_sessions": 1816,
+        "target_sessions": 996
+      },
+      {
+        "source": "/product/phone-case",
+        "target": "/product/phone",
+        "support": 0.187887,
+        "confidence": 0.80298,
+        "lift": 2.721347,
+        "joint_sessions": 1455,
+        "source_sessions": 1812,
+        "target_sessions": 2285
+      },
+      {
+        "source": "/product/phone",
+        "target": "/product/phone-case",
+        "support": 0.187887,
+        "confidence": 0.636761,
+        "lift": 2.721347,
+        "joint_sessions": 1455,
+        "source_sessions": 2285,
+        "target_sessions": 1812
+      },
+      {
+        "source": "/product/phone-case",
+        "target": "/product/charger",
+        "support": 0.091167,
+        "confidence": 0.389625,
+        "lift": 1.661483,
+        "joint_sessions": 706,
+        "source_sessions": 1812,
+        "target_sessions": 1816
+      },
+      {
+        "source": "/product/charger",
+        "target": "/product/phone-case",
+        "support": 0.091167,
+        "confidence": 0.388767,
+        "lift": 1.661483,
+        "joint_sessions": 706,
+        "source_sessions": 1816,
+        "target_sessions": 1812
+      },
+      {
+        "source": "/product/charger",
+        "target": "/product/phone",
+        "support": 0.099432,
+        "confidence": 0.424009,
+        "lift": 1.436991,
+        "joint_sessions": 770,
+        "source_sessions": 1816,
+        "target_sessions": 2285
+      },
+      {
+        "source": "/product/phone",
+        "target": "/product/charger",
+        "support": 0.099432,
+        "confidence": 0.33698,
+        "lift": 1.436991,
+        "joint_sessions": 770,
+        "source_sessions": 2285,
+        "target_sessions": 1816
+      },
+      {
+        "source": "/product/speaker",
+        "target": "/product/charger",
+        "support": 0.050103,
+        "confidence": 0.33506,
+        "lift": 1.428804,
+        "joint_sessions": 388,
+        "source_sessions": 1158,
+        "target_sessions": 1816
+      },
+      {
+        "source": "/product/charger",
+        "target": "/product/speaker",
+        "support": 0.050103,
+        "confidence": 0.213656,
+        "lift": 1.428804,
+        "joint_sessions": 388,
+        "source_sessions": 1816,
+        "target_sessions": 1158
+      },
+      {
+        "source": "/product/headphones",
+        "target": "/product/phone-case",
+        "support": 0.041322,
+        "confidence": 0.321285,
+        "lift": 1.373086,
+        "joint_sessions": 320,
+        "source_sessions": 996,
+        "target_sessions": 1812
+      },
+      {
+        "source": "/product/smart-bulb",
+        "target": "/product/charger",
+        "support": 0.03267,
+        "confidence": 0.31864,
+        "lift": 1.358781,
+        "joint_sessions": 253,
+        "source_sessions": 794,
+        "target_sessions": 1816
+      }
+    ]
+  }
+}
